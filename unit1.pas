@@ -35,6 +35,7 @@ implementation
 procedure TForm1.FormCreate(Sender: TObject);
 begin
   Button2.Height := ComboBox1.Height;
+  Caption := Format('btn: %d | cbb: %d',[Button2.Height, ComboBox1.Height]);
 end;
 
 end.

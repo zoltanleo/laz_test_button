@@ -15,14 +15,15 @@
       <Unit>
         <Filename Value="unit1.pas"/>
         <ComponentName Value="Form1"/>
+        <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="Unit1"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
         <UsageCount Value="20"/>
         <IsVisibleTab Value="True"/>
-        <TopLine Value="23"/>
-        <CursorPos X="37" Y="37"/>
+        <TopLine Value="28"/>
+        <CursorPos X="74" Y="38"/>
       </Unit>
     </Units>
     <JumpHistory>
