@@ -1,0 +1,6 @@
+/release
+/lib
+/debug
+/backup
+*.exe
+
